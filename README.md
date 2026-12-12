@@ -1,54 +1,57 @@
-# Urban Routes – Testes Manuais e Funcionais
+# Urban Routes – Testes Manuais de Aplicação Web
 
 ## Sobre o projeto
 
-Projeto desenvolvido durante a formação em Quality Assurance (QA) pela TripleTen, com foco na validação funcional e visual de uma aplicação de compartilhamento de veículos (Carsharing).
+Projeto desenvolvido durante a Sprint 3 do bootcamp de Análise de QA da TripleTen, com foco em testes manuais e funcionais da aplicação Urban Routes.
+
+## Objetivo
+
+Validar as funcionalidades da aplicação, identificar defeitos e verificar a conformidade do sistema com os requisitos estabelecidos.
+
+## Metodologia e atividades realizadas
+
+- Análise de requisitos.
+- Elaboração e execução de casos de teste.
+- Criação de checklists.
+- Validação de layout e interface.
+- Testes de funcionalidades de pagamento.
+- Testes positivos e negativos.
+- Comparação entre resultados esperados e reais.
+- Identificação e documentação de defeitos.
 
 ## Ferramentas utilizadas
 
+- Google Sheets
 - Jira
-- Google Planilhas
-- Google Chrome
-- Mozilla Firefox
+- Chrome DevTools
 
-## Ambientes de teste
+## Resultados obtidos
 
-- Google Chrome – 800 x 600
-- Mozilla Firefox – 1920 x 1080
-
-## Escopo dos testes
-
-- Validação de layout e interface.
-- Verificação da tarifa Luxury.
-- Validação dos campos de pagamento.
-- Testes de valores limites.
-- Cenários positivos e negativos.
-- Validação da lógica do botão Reservar.
-- Testes de reserva e cancelamento de veículos.
-
-## Resultados do projeto
-
-- 20 verificações de layout.
-- 18 verificações de métodos de pagamento.
-- 6 casos de teste de recursos de reserva.
-- 6 bugs registrados no Jira.
-- Testes realizados em dois ambientes.
-
-Foram documentados testes aprovados, reprovados e bloqueados, conforme os resultados obtidos durante a execução.
+Identificação e documentação de inconsistências na aplicação, contribuindo para a avaliação da qualidade das funcionalidades e da experiência do usuário.
 
 ## Competências desenvolvidas
 
-- Elaboração de checklists.
-- Desenvolvimento de casos de teste.
-- Análise de requisitos.
-- Testes funcionais e de interface.
-- Análise de valores limites.
-- Identificação e documentação de defeitos.
-- Registro de bugs no Jira.
-- Testes em diferentes navegadores.
+- Quality Assurance (QA)
+- Manual Testing
+- Functional Testing
+- Web Testing
+- Test Design
+- Bug Reporting
+- Análise de requisitos
+- Atenção aos detalhes
+
+## Documentação do projeto
+
+[Acessar documentação e resultados dos testes](https://docs.google.com/spreadsheets/d/1PSf98OW2ir1uMfQOISXdKd09344lo9go/edit?gid=199732973#gid=199732973)
+
+## Possíveis melhorias
+
+- Ampliação da cobertura de testes.
+- Automação de cenários repetitivos.
+- Expansão dos testes de regressão.
 
 ## Autora
 
 Ana Paula de Lima
 
-Analista de QA | Formação TripleTen
+Analista de QA Júnior | Quality Assurance
